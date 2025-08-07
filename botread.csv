@@ -1,0 +1,11 @@
+OrderID,CustomerName,Product,Category,Quantity,Price,OrderDate
+1001,John Doe,Wireless Mouse,Electronics,2,25.50,2025-07-15
+1002,Jane Smith,Cotton T-Shirt,Clothing,3,15.00,2025-07-16
+1003,Ali Khan,Running Shoes,Sportswear,1,60.00,2025-07-17
+1004,Sneha Patel,Coffee Maker,Home Appliances,1,85.00,2025-07-18
+1005,Rahul Verma,LED Monitor,Electronics,2,150.00,2025-07-18
+1006,Maria Garcia,Cooking Pan,Kitchen,1,30.00,2025-07-19
+1007,David Lee,Leather Wallet,Accessories,1,45.00,2025-07-20
+1008,Ayesha Khan,Jeans,Clothing,2,40.00,2025-07-21
+1009,Sunil Sharma,Yoga Mat,Sportswear,1,20.00,2025-07-22
+1010,Lisa Wong,Smartphone,Electronics,1,300.00,2025-07-22
